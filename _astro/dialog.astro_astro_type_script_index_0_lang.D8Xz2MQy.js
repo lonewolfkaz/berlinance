@@ -1,0 +1,1 @@
+document.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`[data-dialog]`)?.dataset.dialog,n=t?document.getElementById(t):null;n instanceof HTMLDialogElement?n.showModal():e.target instanceof HTMLDialogElement?e.target.close():e.target.closest(`[data-dialog-close]`)&&e.target.closest(`dialog`)?.close()});
