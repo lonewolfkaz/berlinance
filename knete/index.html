@@ -1,0 +1,62 @@
+<!doctype html>
+<html data-build="0b3e252529" lang="ru" translate="no">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; manifest-src 'self'; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<!-- Половина слов нарисована, переводчик браузера поменял бы только вторую и закрыл бы плашкой прилавок -->
+<meta name="google" content="notranslate">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<meta name="robots" content="noindex">
+<meta name="author" content="Anatoly Verbitsky, hi@anatoly.tech">
+<meta name="copyright" content="© 2026 Anatoly Verbitsky. Все права защищены">
+<meta name="tdm-reservation" content="1">
+<link rel="license" href="copyright.txt">
+<meta name="theme-color" content="#1b1552">
+<meta name="color-scheme" content="only light">
+<meta name="description" content="Рождественская игра Berlinance: ночная смена в берлинском шпети. Карту не берём, чай наливаем.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Späti. Ночная смена">
+<meta property="og:description" content="Карту не берём. Чай наливаем. Рождественская игра Berlinance на две минуты">
+<meta property="og:url" content="https://anatoly.tech/berlinance/knete/">
+<meta property="og:image" content="https://anatoly.tech/berlinance/knete/cover.jpg?597a35c1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<title>Späti. Ночная смена · Berlinance</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="app.webmanifest">
+<link rel="preload" href="fonts/dela-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dela-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/golos-text-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/golos-text-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+html, body { height: 100%; margin: 0; background: #1b1552 }
+.wait { position: fixed; z-index: 1; top: 0; right: 0; bottom: 0; left: 0; display: grid; place-content: center; justify-items: center; gap: 12px; margin: 0; padding: 32px; color: #f6f2ea; font: 700 19px/1.35 'Golos Text', system-ui, sans-serif; text-align: center; pointer-events: none; opacity: 0; animation: wait .4s .5s forwards }
+.wait__stuck { max-width: 320px; font-size: 16px; font-weight: 500; opacity: 0; animation: wait .4s 10s forwards }
+[data-ready] .wait { display: none }
+.game { visibility: hidden }
+@keyframes wait { to { opacity: 1 } }
+</style>
+<noscript><style>.wait { display: none }</style></noscript>
+<script type="module" src="game-0b3e252529.js"></script>
+</head>
+<body>
+<p class="wait">Открываем лавку… <span class="wait__stuck">Долго не открывается? Обнови страницу или открой ссылку в обычном браузере.</span></p>
+<link rel="stylesheet" href="game-0b3e252529.css">
+<main class="game">
+<canvas class="game__canvas" role="img" aria-label="Ночной шпети в Берлине под Рождество: лавка с неоновой вывеской Späti, ёлка и гирлянды"></canvas>
+<p class="game__live hidden" aria-live="polite"></p>
+<div class="game__keys"></div>
+<div class="game__tools" hidden>
+<button class="tool tool_photo" type="button" aria-label="Сделать снимок"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h4l2-3h4l2 3h4v12H4Z"/><circle cx="12" cy="13" r="3.6"/></svg></button>
+<button class="tool tool_pause" type="button" aria-label="Пауза"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>
+</div>
+<div class="game__ui"></div>
+<p class="game__turn">Поверни телефон, так удобнее</p>
+<noscript><p class="game__off">Игре нужен JavaScript. Включи его, и лавка откроется.</p></noscript>
+</main>
+</body>
+</html>

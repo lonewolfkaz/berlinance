@@ -1,0 +1,19 @@
+{
+  "@context": ["http://www.w3.org/ns/odrl.jsonld", "http://www.w3.org/ns/tdmrep.jsonld"],
+  "@type": "Offer",
+  "profile": "http://www.w3.org/ns/tdmrep",
+  "uid": "https://anatoly.tech/berlinance/spaeti/rights.json",
+  "assigner": {
+    "uid": "https://anatoly.tech/",
+    "vcard:fn": "Anatoly Verbitsky",
+    "vcard:hasEmail": "mailto:hi@anatoly.tech",
+    "vcard:hasURL": "https://anatoly.tech/berlinance/spaeti/spaeti-rights-en.pdf"
+  },
+  "permission": [
+    {
+      "target": "https://anatoly.tech/berlinance/spaeti/",
+      "action": "tdm:mine",
+      "duty": [{ "action": "obtainConsent" }]
+    }
+  ]
+}
